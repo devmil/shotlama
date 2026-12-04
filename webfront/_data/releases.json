@@ -4,86 +4,165 @@
       {
         "architecture": "x86_64",
         "bytes": 43915768,
-        "file": "ShotLama-0.1.0-beta.2-3-linux-x86_64.AppImage",
+        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage",
         "format": "AppImage",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "4807ab0a37c1722a92eb3130bf5137c3b831e1d609c4e2331f5ce8fc737e31e6",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-linux-x86_64.AppImage"
+        "sha256": "d2d89ff36ca768d53238a008edb09d4510210be1254d394c4a79d6c0dc84d222",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage"
       },
       {
         "architecture": "x86_64",
-        "bytes": 47170966,
-        "file": "ShotLama-0.1.0-beta.2-3-linux-x86_64.deb",
+        "bytes": 47171070,
+        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.deb",
         "format": "deb",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "077d6a5982afc0e89e89097e0968462308b82869dca7623fe5d58460a32fe484",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-linux-x86_64.deb"
+        "sha256": "4dab544664507ca883fdc316e344762646f3ed1301baba1c663fa1c9b856c1d7",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.deb"
       },
       {
         "architecture": "x86_64",
-        "bytes": 35248527,
-        "file": "ShotLama-0.1.0-beta.2-3-linux-x86_64.pkg.tar.zst",
+        "bytes": 35249959,
+        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst",
         "format": "pkg.tar.zst",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "7df6c08ebc9506f2104225934e80d4861e30c25d85bfbc8b3a09e349d76c2a15",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-linux-x86_64.pkg.tar.zst"
+        "sha256": "e70dc7ace4c6256b786a7e2e39d9674c655b40c561a2f5a5e5f8cd048b73b7af",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst"
       },
       {
         "architecture": "x86_64",
-        "bytes": 35355986,
-        "file": "ShotLama-0.1.0-beta.2-3-linux-x86_64.rpm",
+        "bytes": 35355745,
+        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm",
         "format": "rpm",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "66187b69d0c411cde09b5924b603d8aad17fbb88054d0b525aea532c18123fcb",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-linux-x86_64.rpm"
+        "sha256": "2fbc944852717d66fc63caa03a1c373e4ad2ed560ffc57734f37bf98fbf07ca0",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm"
       },
       {
         "architecture": "x86_64",
-        "bytes": 47134288,
-        "file": "ShotLama-0.1.0-beta.2-3-linux-x86_64.tar.gz",
+        "bytes": 47133955,
+        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz",
         "format": "tar.gz",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "e8ca9a2e181b4db1b737b74ae48e212928a406cba7244b6e690921bfb4f9a15a",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-linux-x86_64.tar.gz"
+        "sha256": "912ac61e6b4e9d0bea8d4bc6cecbb319da3022a028d9ac777b5b936ac43fe44c",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz"
       },
       {
         "architecture": "universal",
-        "bytes": 74001454,
-        "file": "ShotLama-0.1.0-beta.2-3-macos-universal.dmg",
+        "bytes": 73844669,
+        "file": "ShotLama-0.1.0-beta.3-4-macos-universal.dmg",
         "format": "dmg",
         "minimum_system": "macOS 14",
         "platform": "macos",
-        "sha256": "824c231ade5aaa8c25414beeb1ab71d7557b220711ed4657e46cb274c08e4d6f",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-macos-universal.dmg"
+        "sha256": "ab4286f8a6e8a5bbfd7ed6c3e34a5b63ed4836fde89fb4eb50127ad410ce35f6",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-macos-universal.dmg"
       },
       {
         "architecture": "x86_64",
-        "bytes": 30560043,
-        "file": "ShotLama-0.1.0-beta.2-3-windows-x86_64.msi",
+        "bytes": 30560047,
+        "file": "ShotLama-0.1.0-beta.3-4-windows-x86_64.msi",
         "format": "msi",
         "minimum_system": "Windows 10 1809",
         "platform": "windows",
-        "sha256": "2c07bfb63b5eae16a65e5b6fb27e246a5b1862c1e7e7c4538a158ef4b8270e75",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.2-3/ShotLama-0.1.0-beta.2-3-windows-x86_64.msi"
+        "sha256": "ab9ebc6eb77bbce665d07ee76a0bca55c9dcfc895c2ae4b47edd8398d4dbf2c6",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-windows-x86_64.msi"
       }
     ],
-    "build": 3,
+    "build": 4,
     "channel": "beta",
     "notes": [
-      "The tray icon now matches the panel: on Omarchy it follows the bar colour, so it stays visible on dark bars. Preferences > General > Status item icon can force a light or dark icon for other panels.",
-      "Picking a colour in the editor's style bar and in Preferences works again.",
-      "The editor no longer leaves parts of its window unpainted after a tool change or an edit, seen with tiled windows and display scaling on Hyprland."
+      "Windows: the Start menu entry, the title bar and the taskbar show the ShotLama icon."
     ],
-    "tag": "v0.1.0-beta.2-3",
-    "version": "0.1.0-beta.2"
+    "tag": "v0.1.0-beta.3-4",
+    "version": "0.1.0-beta.3"
   },
   "product": "ShotLama",
   "releases": [
+    {
+      "assets": [
+        {
+          "architecture": "x86_64",
+          "bytes": 43915768,
+          "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage",
+          "format": "AppImage",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "d2d89ff36ca768d53238a008edb09d4510210be1254d394c4a79d6c0dc84d222",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 47171070,
+          "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.deb",
+          "format": "deb",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "4dab544664507ca883fdc316e344762646f3ed1301baba1c663fa1c9b856c1d7",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.deb"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 35249959,
+          "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst",
+          "format": "pkg.tar.zst",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "e70dc7ace4c6256b786a7e2e39d9674c655b40c561a2f5a5e5f8cd048b73b7af",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 35355745,
+          "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm",
+          "format": "rpm",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "2fbc944852717d66fc63caa03a1c373e4ad2ed560ffc57734f37bf98fbf07ca0",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 47133955,
+          "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz",
+          "format": "tar.gz",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "912ac61e6b4e9d0bea8d4bc6cecbb319da3022a028d9ac777b5b936ac43fe44c",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz"
+        },
+        {
+          "architecture": "universal",
+          "bytes": 73844669,
+          "file": "ShotLama-0.1.0-beta.3-4-macos-universal.dmg",
+          "format": "dmg",
+          "minimum_system": "macOS 14",
+          "platform": "macos",
+          "sha256": "ab4286f8a6e8a5bbfd7ed6c3e34a5b63ed4836fde89fb4eb50127ad410ce35f6",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-macos-universal.dmg"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 30560047,
+          "file": "ShotLama-0.1.0-beta.3-4-windows-x86_64.msi",
+          "format": "msi",
+          "minimum_system": "Windows 10 1809",
+          "platform": "windows",
+          "sha256": "ab9ebc6eb77bbce665d07ee76a0bca55c9dcfc895c2ae4b47edd8398d4dbf2c6",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-windows-x86_64.msi"
+        }
+      ],
+      "build": 4,
+      "channel": "beta",
+      "notes": [
+        "Windows: the Start menu entry, the title bar and the taskbar show the ShotLama icon."
+      ],
+      "tag": "v0.1.0-beta.3-4",
+      "version": "0.1.0-beta.3"
+    },
     {
       "assets": [
         {
