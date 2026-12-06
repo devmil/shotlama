@@ -739,7 +739,9 @@ html:not(.js) .lang-switch:has(button) { display: none; }
   position: relative; z-index: 1; padding: 3px 8px; border: 0; border-radius: 6px; cursor: pointer;
   background: var(--pane-hover); color: var(--ink-muted); font: 11px var(--font-mono);
 }
-.asset-get { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); }
+/* Decorative: the masked icon forms its own stacking context above the
+   row's link overlay, so it must let clicks through to the link. */
+.asset-get { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); pointer-events: none; }
 .asset.suggested .asset-get { background: var(--accent); color: var(--on-accent); }
 .platform-empty { margin: 14px 0 0; padding: 12px; border-radius: 12px; background: var(--pane-alt); font-size: 13.5px; }
 .download-extra { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
