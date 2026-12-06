@@ -3,85 +3,174 @@
     "assets": [
       {
         "architecture": "x86_64",
-        "bytes": 43915768,
-        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage",
+        "bytes": 43940344,
+        "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.AppImage",
         "format": "AppImage",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "d2d89ff36ca768d53238a008edb09d4510210be1254d394c4a79d6c0dc84d222",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.AppImage"
+        "sha256": "e42ef54e254c90acc588b40666a35ec21c0d093339b090f18df7a27d28f0a0da",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.AppImage"
       },
       {
         "architecture": "x86_64",
-        "bytes": 47171070,
-        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.deb",
+        "bytes": 47191304,
+        "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.deb",
         "format": "deb",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "4dab544664507ca883fdc316e344762646f3ed1301baba1c663fa1c9b856c1d7",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.deb"
+        "sha256": "44527a22f311a39603b6e705eb5be8cb07573ce7a5bc027410884a5ad15f048c",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.deb"
       },
       {
         "architecture": "x86_64",
-        "bytes": 35249959,
-        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst",
+        "bytes": 35262945,
+        "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.pkg.tar.zst",
         "format": "pkg.tar.zst",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "e70dc7ace4c6256b786a7e2e39d9674c655b40c561a2f5a5e5f8cd048b73b7af",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.pkg.tar.zst"
+        "sha256": "349ef2ca1514a991be37e9e46f29c69838a2e0cfca68ea9fd0cff8bb4f75f29c",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.pkg.tar.zst"
       },
       {
         "architecture": "x86_64",
-        "bytes": 35355745,
-        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm",
+        "bytes": 35370067,
+        "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.rpm",
         "format": "rpm",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "2fbc944852717d66fc63caa03a1c373e4ad2ed560ffc57734f37bf98fbf07ca0",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.rpm"
+        "sha256": "750b48a006015531aba8ef461d1e7a2c3c10e0938ec3d97174f42d8fd2b53ca1",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.rpm"
       },
       {
         "architecture": "x86_64",
-        "bytes": 47133955,
-        "file": "ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz",
+        "bytes": 47154315,
+        "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.tar.gz",
         "format": "tar.gz",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "912ac61e6b4e9d0bea8d4bc6cecbb319da3022a028d9ac777b5b936ac43fe44c",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-linux-x86_64.tar.gz"
+        "sha256": "4816483b84199faf4d432ed95061cf19d325b943145be0e79bd9d3cfd63ee393",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.tar.gz"
       },
       {
         "architecture": "universal",
-        "bytes": 73844669,
-        "file": "ShotLama-0.1.0-beta.3-4-macos-universal.dmg",
+        "bytes": 74023362,
+        "file": "ShotLama-0.1.0-beta.4-5-macos-universal.dmg",
         "format": "dmg",
         "minimum_system": "macOS 14",
         "platform": "macos",
-        "sha256": "ab4286f8a6e8a5bbfd7ed6c3e34a5b63ed4836fde89fb4eb50127ad410ce35f6",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-macos-universal.dmg"
+        "sha256": "1a5949d8a796a3089c97e54db5d2e8d6ac0fbab2eeb852f10c747ac0a62229ff",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-macos-universal.dmg"
       },
       {
         "architecture": "x86_64",
-        "bytes": 30560047,
-        "file": "ShotLama-0.1.0-beta.3-4-windows-x86_64.msi",
+        "bytes": 30576431,
+        "file": "ShotLama-0.1.0-beta.4-5-windows-x86_64.msi",
         "format": "msi",
         "minimum_system": "Windows 10 1809",
         "platform": "windows",
-        "sha256": "ab9ebc6eb77bbce665d07ee76a0bca55c9dcfc895c2ae4b47edd8398d4dbf2c6",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.3-4/ShotLama-0.1.0-beta.3-4-windows-x86_64.msi"
+        "sha256": "8ff097cac6a5767b1c471dc2561e8128d872e30381e5b2a6fc59a61a7186daa4",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-windows-x86_64.msi"
       }
     ],
-    "build": 4,
+    "build": 5,
     "channel": "beta",
     "notes": [
-      "Windows: the Start menu entry, the title bar and the taskbar show the ShotLama icon."
+      "Annotate: choosing a colour from the palette or the colour picker works again, and the picker opens fully on screen.",
+      "Linux: the status item comes back by itself when the panel restarts or briefly stops answering.",
+      "Quick Access: the ⋯ menu shows every item without scrolling, and the card and its buttons look cleaner.",
+      "Annotate: a reworked style bar. Its controls are grouped, toggles such as Shadow are compact chips, and sliders show their name and value. It always fits the window: with less room the palette moves into the colour button, and in narrow or short windows the Tool style button opens every option in a panel. `K` opens the colours.",
+      "Annotate: selecting an element no longer resizes the canvas, the Drag image button sits next to Copy, and clicking the zoom level shows the capture at 100 %."
     ],
-    "tag": "v0.1.0-beta.3-4",
-    "version": "0.1.0-beta.3"
+    "tag": "v0.1.0-beta.4-5",
+    "version": "0.1.0-beta.4"
   },
   "product": "ShotLama",
   "releases": [
+    {
+      "assets": [
+        {
+          "architecture": "x86_64",
+          "bytes": 43940344,
+          "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.AppImage",
+          "format": "AppImage",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "e42ef54e254c90acc588b40666a35ec21c0d093339b090f18df7a27d28f0a0da",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.AppImage"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 47191304,
+          "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.deb",
+          "format": "deb",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "44527a22f311a39603b6e705eb5be8cb07573ce7a5bc027410884a5ad15f048c",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.deb"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 35262945,
+          "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.pkg.tar.zst",
+          "format": "pkg.tar.zst",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "349ef2ca1514a991be37e9e46f29c69838a2e0cfca68ea9fd0cff8bb4f75f29c",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.pkg.tar.zst"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 35370067,
+          "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.rpm",
+          "format": "rpm",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "750b48a006015531aba8ef461d1e7a2c3c10e0938ec3d97174f42d8fd2b53ca1",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.rpm"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 47154315,
+          "file": "ShotLama-0.1.0-beta.4-5-linux-x86_64.tar.gz",
+          "format": "tar.gz",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "4816483b84199faf4d432ed95061cf19d325b943145be0e79bd9d3cfd63ee393",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-linux-x86_64.tar.gz"
+        },
+        {
+          "architecture": "universal",
+          "bytes": 74023362,
+          "file": "ShotLama-0.1.0-beta.4-5-macos-universal.dmg",
+          "format": "dmg",
+          "minimum_system": "macOS 14",
+          "platform": "macos",
+          "sha256": "1a5949d8a796a3089c97e54db5d2e8d6ac0fbab2eeb852f10c747ac0a62229ff",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-macos-universal.dmg"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 30576431,
+          "file": "ShotLama-0.1.0-beta.4-5-windows-x86_64.msi",
+          "format": "msi",
+          "minimum_system": "Windows 10 1809",
+          "platform": "windows",
+          "sha256": "8ff097cac6a5767b1c471dc2561e8128d872e30381e5b2a6fc59a61a7186daa4",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.4-5/ShotLama-0.1.0-beta.4-5-windows-x86_64.msi"
+        }
+      ],
+      "build": 5,
+      "channel": "beta",
+      "notes": [
+        "Annotate: choosing a colour from the palette or the colour picker works again, and the picker opens fully on screen.",
+        "Linux: the status item comes back by itself when the panel restarts or briefly stops answering.",
+        "Quick Access: the ⋯ menu shows every item without scrolling, and the card and its buttons look cleaner.",
+        "Annotate: a reworked style bar. Its controls are grouped, toggles such as Shadow are compact chips, and sliders show their name and value. It always fits the window: with less room the palette moves into the colour button, and in narrow or short windows the Tool style button opens every option in a panel. `K` opens the colours.",
+        "Annotate: selecting an element no longer resizes the canvas, the Drag image button sits next to Copy, and clicking the zoom level shows the capture at 100 %."
+      ],
+      "tag": "v0.1.0-beta.4-5",
+      "version": "0.1.0-beta.4"
+    },
     {
       "assets": [
         {
