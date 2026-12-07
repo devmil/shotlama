@@ -3,6 +3,7 @@
     ".shotlama-site-owner",
     "README.md",
     "_data/releases.json",
+    "appcast.xml",
     "assets/brand/icon-256.png",
     "assets/brand/icon-32.png",
     "assets/brand/icon-512.png",

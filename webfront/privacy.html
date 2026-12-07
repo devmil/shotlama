@@ -34,7 +34,7 @@
     <article class="island legal">
       <p class="eyebrow">Privacy</p>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 10 October 2026</p>
+      <p class="updated">Last updated: 7 December 2026</p>
       <p>This policy explains how the ShotLama website at devmil.de/shotlama and the ShotLama app for macOS, Windows and Linux handle personal data.</p>
 
       <h2>1. Controller</h2>
@@ -58,8 +58,9 @@
       <h2>6. The app</h2>
       <p>ShotLama is in development and has not been released yet. This section describes the current builds. It will be updated before the first release and whenever the app’s behaviour changes.</p>
       <h3>Network</h3>
-      <p>The current version of ShotLama makes no connections to the internet. It contains no analytics, telemetry, crash reporting or advertising. It uses only local interfaces of your computer, for example to make sure a single instance runs and, on Linux, to talk to your desktop.</p>
-      <p>An update check is planned. It will run only when you start it or turn on a weekly schedule. Before it is enabled, this section will name the server it contacts and the data it sends.</p>
+      <p>ShotLama contains no analytics, telemetry, crash reporting or advertising. Apart from the update check below, it makes no connections to the internet. It uses only local interfaces of your computer, for example to make sure a single instance runs and, on Linux, to talk to your desktop.</p>
+      <p><strong>Update check on macOS:</strong> ShotLama uses the Sparkle framework. It checks when you choose <em>Check for Updates…</em> and, if you agree when Sparkle first asks, automatically once a day. A check downloads the update feed from <code>https://devmil.de/shotlama/appcast.xml</code>, served by GitHub Pages. The request carries your IP address and a user agent naming ShotLama’s version and Sparkle; it sends no identifier or system profile. When you install an update, the package is downloaded from GitHub Releases and its signature is checked before installation. Sparkle’s own window lets you turn automatic checks off.</p>
+      <p><strong>Linux and Windows:</strong> <em>Check for Updates…</em> opens the download page in your browser; ShotLama itself contacts no server.</p>
       <h3>Captures, History and settings</h3>
       <p>Captures, annotations, History and settings stay on your computer. Saved captures go to the folder you choose; by default this is the Desktop on macOS and Pictures/ShotLama on Windows and Linux. History, settings and a small clipboard cache are kept in ShotLama’s data folder in your user account. History keeps captures for 30 days by default, and you can change this or clear it.</p>
       <p>A capture leaves your computer only when you send it: by copying it to the clipboard, dragging it into another app, saving it to a folder or, on macOS, choosing a service in the system’s share menu. The app or service you hand it to processes it under its own terms.</p>
