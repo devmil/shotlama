@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.9</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Fixed &amp;quot;The screen couldn&amp;#x27;t be captured&amp;quot; appearing after a few captures, especially with large or several displays. Restarting ShotLama no longer needed.&lt;/li&gt;&lt;li&gt;A capture that fails once no longer blocks every later capture until ShotLama restarts.&lt;/li&gt;&lt;li&gt;Quick Access: drag the strip below a preview to move the previews anywhere on the screen.&lt;/li&gt;&lt;li&gt;macOS: Check for Updates… no longer shows &amp;quot;Update Error&amp;quot;. Install this version by hand once; from then on ShotLama updates itself.&lt;/li&gt;&lt;li&gt;macOS: the opened disk image shows the ShotLama icon.&lt;/li&gt;&lt;li&gt;Diagnostics now record failures, so an exported diagnostics log shows what went wrong.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.9-10/ShotLama-0.1.0-beta.9-10-macos-universal.dmg" length="94309412" type="application/octet-stream" sparkle:edSignature="M9C67Pf7x98jcCtqH4zyBgRxlBdtVFU3xB/EhEU4Gkgv0koRqhCkH67FdLkh+36M8BzADXRWh37bBZExoRPBAw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.8</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>9</sparkle:version>
