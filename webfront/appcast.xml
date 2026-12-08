@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.11</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Linux: Stop Recording in the tray menu works on the first click.&lt;/li&gt;&lt;li&gt;Linux: recordings save to your output folder again, and Save, Export and the video editor no longer fail with &amp;quot;history.invalidData&amp;quot;.&lt;/li&gt;&lt;li&gt;Linux: a fullscreen recording shows its timer and controls on your other display, where they are not recorded.&lt;/li&gt;&lt;li&gt;Capture Window highlights the window that is actually on top under the pointer (Linux, Hyprland).&lt;/li&gt;&lt;li&gt;Capture Window: Tab and Shift+Tab step through every window, and the application name and size are larger and easier to read.&lt;/li&gt;&lt;li&gt;Moving the Quick Access previews, pins and the camera bubble keeps up with the pointer (Linux, Hyprland).&lt;/li&gt;&lt;li&gt;macOS: the Wallpaper background shows your desktop picture instead of the default.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-macos-universal.dmg" length="94319181" type="application/octet-stream" sparkle:edSignature="E4zJfCkvfuMfR4eFStNmwhCtW4suGZHY4qj7qisi1GDF/NBYCGu1PoJqG6luiXmsJlti/dTC+vEToSOJYar5Bw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.10</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>11</sparkle:version>

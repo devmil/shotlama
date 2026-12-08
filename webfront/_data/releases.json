@@ -3,86 +3,180 @@
     "assets": [
       {
         "architecture": "x86_64",
-        "bytes": 44734968,
-        "file": "ShotLama-0.1.0-beta.10-11-linux-x86_64.AppImage",
+        "bytes": 44743160,
+        "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.AppImage",
         "format": "AppImage",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "1aac0ef188c5c2ff75c4ee6e31b5fd9a2f15cefe1e3580ccebd2176b431aca02",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-linux-x86_64.AppImage"
+        "sha256": "8e7e525aad76764e5993d747786992f02cb7198aa72066c4e1ca7ed2400fb765",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.AppImage"
       },
       {
         "architecture": "x86_64",
-        "bytes": 48070770,
-        "file": "ShotLama-0.1.0-beta.10-11-linux-x86_64.deb",
+        "bytes": 48077138,
+        "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.deb",
         "format": "deb",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "5c1f4391884647e2f2fcb257365676df88f434a1f2178171f0bda51c64e9a45b",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-linux-x86_64.deb"
+        "sha256": "5ae714805cce5cd67398ba0c61c797096067bb7fce250b739beefa970d5cb5fd",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.deb"
       },
       {
         "architecture": "x86_64",
-        "bytes": 35944945,
-        "file": "ShotLama-0.1.0-beta.10-11-linux-x86_64.pkg.tar.zst",
+        "bytes": 35949684,
+        "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.pkg.tar.zst",
         "format": "pkg.tar.zst",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "79cde3627c0b8afb3dbfa44ad8950fd20d7380ac8720ce80ff00eab95754e5cf",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-linux-x86_64.pkg.tar.zst"
+        "sha256": "d2b43f9bad98149eae8f5a81253c415c275e38fc77e5d5305a4122845df47f8a",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.pkg.tar.zst"
       },
       {
         "architecture": "x86_64",
-        "bytes": 36037253,
-        "file": "ShotLama-0.1.0-beta.10-11-linux-x86_64.rpm",
+        "bytes": 36042286,
+        "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.rpm",
         "format": "rpm",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "714bc4fe929f39d1c92f74eb8e277112bb902febbdcbf54a1cb29e1c652a59ce",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-linux-x86_64.rpm"
+        "sha256": "83f9d391c7874415fb75ba9864fecd3d6dd09ff889a8662681200707f07fd817",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.rpm"
       },
       {
         "architecture": "x86_64",
-        "bytes": 48043162,
-        "file": "ShotLama-0.1.0-beta.10-11-linux-x86_64.tar.gz",
+        "bytes": 48048599,
+        "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.tar.gz",
         "format": "tar.gz",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "e9d1a2853f2263e90dd0497df37a881b6b0787a7dde8cdd5e847b52c6e9a0f10",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-linux-x86_64.tar.gz"
+        "sha256": "7c89e6cef636cb9be1b75e44db9680c40af649e1d47cb980ae5044f2fbce0688",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.tar.gz"
       },
       {
         "architecture": "universal",
-        "bytes": 94308922,
-        "file": "ShotLama-0.1.0-beta.10-11-macos-universal.dmg",
+        "bytes": 94319181,
+        "file": "ShotLama-0.1.0-beta.11-12-macos-universal.dmg",
         "format": "dmg",
         "minimum_system": "macOS 14",
         "platform": "macos",
-        "sha256": "933afd4137e135b1e475ab8f644378c3e95f2016c2b2d338a45cd7a8640ba223",
-        "update_signature": "Csid55Nr/INxdO6p9LZhqLkzulAyvnmsnBLADekDyITAbeU6ovqYxo2Jx+0E6GFShstKKM++IIgGh1Ti8/8mBQ==",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-macos-universal.dmg"
+        "sha256": "7fa18173bf4b64cd6f1c9a949d90036dd6f8d10876ddae19765e651ee6da9ec8",
+        "update_signature": "E4zJfCkvfuMfR4eFStNmwhCtW4suGZHY4qj7qisi1GDF/NBYCGu1PoJqG6luiXmsJlti/dTC+vEToSOJYar5Bw==",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-macos-universal.dmg"
       },
       {
         "architecture": "x86_64",
-        "bytes": 30601011,
-        "file": "ShotLama-0.1.0-beta.10-11-windows-x86_64.msi",
+        "bytes": 30605107,
+        "file": "ShotLama-0.1.0-beta.11-12-windows-x86_64.msi",
         "format": "msi",
         "minimum_system": "Windows 10 1809",
         "platform": "windows",
-        "sha256": "49468e3073d773880fed25cf33f3ec76e0ffa10f37c9db00bcbc1e4b28e02ca5",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-windows-x86_64.msi"
+        "sha256": "8d2e12c3647c8cd609386c6a93c8bc6ed093840245f9cf8e70eaeeed95944216",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-windows-x86_64.msi"
       }
     ],
-    "build": 11,
+    "build": 12,
     "channel": "beta",
     "notes": [
-      "Fixed area, window and the other selection captures doing nothing and then showing \"The screen couldn't be captured\" (since beta.7, on all platforms)."
+      "Linux: Stop Recording in the tray menu works on the first click.",
+      "Linux: recordings save to your output folder again, and Save, Export and the video editor no longer fail with \"history.invalidData\".",
+      "Linux: a fullscreen recording shows its timer and controls on your other display, where they are not recorded.",
+      "Capture Window highlights the window that is actually on top under the pointer (Linux, Hyprland).",
+      "Capture Window: Tab and Shift+Tab step through every window, and the application name and size are larger and easier to read.",
+      "Moving the Quick Access previews, pins and the camera bubble keeps up with the pointer (Linux, Hyprland).",
+      "macOS: the Wallpaper background shows your desktop picture instead of the default."
     ],
-    "tag": "v0.1.0-beta.10-11",
-    "version": "0.1.0-beta.10"
+    "tag": "v0.1.0-beta.11-12",
+    "version": "0.1.0-beta.11"
   },
   "product": "ShotLama",
   "releases": [
+    {
+      "assets": [
+        {
+          "architecture": "x86_64",
+          "bytes": 44743160,
+          "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.AppImage",
+          "format": "AppImage",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "8e7e525aad76764e5993d747786992f02cb7198aa72066c4e1ca7ed2400fb765",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.AppImage"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 48077138,
+          "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.deb",
+          "format": "deb",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "5ae714805cce5cd67398ba0c61c797096067bb7fce250b739beefa970d5cb5fd",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.deb"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 35949684,
+          "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.pkg.tar.zst",
+          "format": "pkg.tar.zst",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "d2b43f9bad98149eae8f5a81253c415c275e38fc77e5d5305a4122845df47f8a",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.pkg.tar.zst"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 36042286,
+          "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.rpm",
+          "format": "rpm",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "83f9d391c7874415fb75ba9864fecd3d6dd09ff889a8662681200707f07fd817",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.rpm"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 48048599,
+          "file": "ShotLama-0.1.0-beta.11-12-linux-x86_64.tar.gz",
+          "format": "tar.gz",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "7c89e6cef636cb9be1b75e44db9680c40af649e1d47cb980ae5044f2fbce0688",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-linux-x86_64.tar.gz"
+        },
+        {
+          "architecture": "universal",
+          "bytes": 94319181,
+          "file": "ShotLama-0.1.0-beta.11-12-macos-universal.dmg",
+          "format": "dmg",
+          "minimum_system": "macOS 14",
+          "platform": "macos",
+          "sha256": "7fa18173bf4b64cd6f1c9a949d90036dd6f8d10876ddae19765e651ee6da9ec8",
+          "update_signature": "E4zJfCkvfuMfR4eFStNmwhCtW4suGZHY4qj7qisi1GDF/NBYCGu1PoJqG6luiXmsJlti/dTC+vEToSOJYar5Bw==",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-macos-universal.dmg"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 30605107,
+          "file": "ShotLama-0.1.0-beta.11-12-windows-x86_64.msi",
+          "format": "msi",
+          "minimum_system": "Windows 10 1809",
+          "platform": "windows",
+          "sha256": "8d2e12c3647c8cd609386c6a93c8bc6ed093840245f9cf8e70eaeeed95944216",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.11-12/ShotLama-0.1.0-beta.11-12-windows-x86_64.msi"
+        }
+      ],
+      "build": 12,
+      "channel": "beta",
+      "notes": [
+        "Linux: Stop Recording in the tray menu works on the first click.",
+        "Linux: recordings save to your output folder again, and Save, Export and the video editor no longer fail with \"history.invalidData\".",
+        "Linux: a fullscreen recording shows its timer and controls on your other display, where they are not recorded.",
+        "Capture Window highlights the window that is actually on top under the pointer (Linux, Hyprland).",
+        "Capture Window: Tab and Shift+Tab step through every window, and the application name and size are larger and easier to read.",
+        "Moving the Quick Access previews, pins and the camera bubble keeps up with the pointer (Linux, Hyprland).",
+        "macOS: the Wallpaper background shows your desktop picture instead of the default."
+      ],
+      "tag": "v0.1.0-beta.11-12",
+      "version": "0.1.0-beta.11"
+    },
     {
       "assets": [
         {
@@ -423,89 +517,6 @@
       ],
       "tag": "v0.1.0-beta.7-8",
       "version": "0.1.0-beta.7"
-    },
-    {
-      "assets": [
-        {
-          "architecture": "x86_64",
-          "bytes": 43952632,
-          "file": "ShotLama-0.1.0-beta.6-7-linux-x86_64.AppImage",
-          "format": "AppImage",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "9b54c4ef941c0b41962860b7025afc537eeb05eda03f17c4f9de48d7189b2c13",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-linux-x86_64.AppImage"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 47204022,
-          "file": "ShotLama-0.1.0-beta.6-7-linux-x86_64.deb",
-          "format": "deb",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "2757a5b9784d18cd679f4188a5204724603657e713a04546b0ca406fade55d73",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-linux-x86_64.deb"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 35272829,
-          "file": "ShotLama-0.1.0-beta.6-7-linux-x86_64.pkg.tar.zst",
-          "format": "pkg.tar.zst",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "69d5c6d1f85ea646f6848f1fee2de681f8c930408a5646495d05c9ba218172d5",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-linux-x86_64.pkg.tar.zst"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 35378923,
-          "file": "ShotLama-0.1.0-beta.6-7-linux-x86_64.rpm",
-          "format": "rpm",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "89142fe8ab431dd4e122b805967487dd7cd8a56eb182f36d453d1a2512c8f71e",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-linux-x86_64.rpm"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 47167978,
-          "file": "ShotLama-0.1.0-beta.6-7-linux-x86_64.tar.gz",
-          "format": "tar.gz",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "0c520c7e88de477dd955161ba8937ad1a9fc204496fc9e02fabb787bfb89e3d1",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-linux-x86_64.tar.gz"
-        },
-        {
-          "architecture": "universal",
-          "bytes": 74072795,
-          "file": "ShotLama-0.1.0-beta.6-7-macos-universal.dmg",
-          "format": "dmg",
-          "minimum_system": "macOS 14",
-          "platform": "macos",
-          "sha256": "6d28fea1e44faf7d41110df03224e21170b2da0b0c15abaf8ea818db05bc57e3",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-macos-universal.dmg"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 30588719,
-          "file": "ShotLama-0.1.0-beta.6-7-windows-x86_64.msi",
-          "format": "msi",
-          "minimum_system": "Windows 10 1809",
-          "platform": "windows",
-          "sha256": "407554442253b2f4fab296b775848405ae18e741a7ba12610bc7a53728159681",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.6-7/ShotLama-0.1.0-beta.6-7-windows-x86_64.msi"
-        }
-      ],
-      "build": 7,
-      "channel": "beta",
-      "notes": [
-        "Quick Access: with Save chosen after capture, the card stays on screen instead of closing right away.",
-        "Linux: on Omarchy, window captures use your desktop wallpaper as their backdrop, and follow a new wallpaper or theme without a restart.",
-        "Annotate: a capture opened from Quick Access keeps its background, and opening it again keeps your earlier edits."
-      ],
-      "tag": "v0.1.0-beta.6-7",
-      "version": "0.1.0-beta.6"
     }
   ],
   "schema_version": 1
