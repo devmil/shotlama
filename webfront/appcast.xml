@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.12</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Recovered recordings no longer keep a duplicate copy on disk; leftover copies from earlier recoveries move to the Trash on the next start.&lt;/li&gt;&lt;li&gt;Dragging a recording out of Quick Access drops the video file instead of a picture.&lt;/li&gt;&lt;li&gt;The video editor shows long recordings right away instead of after several seconds (Linux).&lt;/li&gt;&lt;li&gt;Saving or exporting a recording while another export runs waits for it instead of failing.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.12-13/ShotLama-0.1.0-beta.12-13-macos-universal.dmg" length="94361566" type="application/octet-stream" sparkle:edSignature="gyt4fkGpvIsmCCGbtIH3cNeOlX3FxeFut5CiJ0da4jqgnlK/85Q0t3JlCN7vvD8niu1nd5sBNLIvLNPmVwtcCg==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.11</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>12</sparkle:version>
