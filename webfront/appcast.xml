@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0">
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>ShotLama</title>
     <link>https://devmil.de/shotlama/releases.html</link>
     <description>ShotLama updates for macOS</description>
     <language>en</language>
+    <item>
+      <title>ShotLama 0.1.0-beta.8</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Linux: recordings with detailed frames now save, play and export. Interrupted recordings that could not be recovered before are recovered at the next launch, and the &amp;quot;could not be recovered&amp;quot; message stops appearing at every start.&lt;/li&gt;&lt;li&gt;macOS: Check for Updates… now finds, downloads and installs new versions inside ShotLama, and can check automatically once a day if you agree. Updates start with the release after this one.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.8-9/ShotLama-0.1.0-beta.8-9-macos-universal.dmg" length="95328152" type="application/octet-stream" sparkle:edSignature="eTopKR5t6mPNvfYH8VzZmfe8EzVMFBsUk29pvYKTkFa0WJzA3v6g40WUihtWOZbDoT1eb5NRlSIzQOeuf74yCw==" />
+    </item>
   </channel>
 </rss>
