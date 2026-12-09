@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.14</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Saved and exported recordings show their correct length in players and file browsers.&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s filmstrip shows thumbnails along the whole timeline, without black gaps, and loads much faster (Linux).&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s estimated file size is accurate for recordings you export unchanged.&lt;/li&gt;&lt;li&gt;Recordings are ready seconds after you stop them: the Quick Access card, Save, dragging and exporting an unedited recording from the video editor no longer take minutes (Linux).&lt;/li&gt;&lt;li&gt;Saving or dragging a recording, or recording again, while the video editor is open no longer fails with &amp;quot;history.busy&amp;quot;.&lt;/li&gt;&lt;li&gt;A recording no longer keeps a second copy on disk until the next start.&lt;/li&gt;&lt;li&gt;Linux: when a fullscreen recording has no room for the recording controls, they show during the countdown with a hint, and &amp;quot;Saving…&amp;quot; appears after you stop. Click ShotLama&amp;#x27;s status icon to stop a recording.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.14-15/ShotLama-0.1.0-beta.14-15-macos-universal.dmg" length="94421312" type="application/octet-stream" sparkle:edSignature="dQLAUTAI+CgS8qFRySIEwMl8sJXbfBwapT3ipRioMTjO763E0eJPMqThqzpxtHEX0wAW+KbDK41evNuwoiPaAw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.13</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>14</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Fixed area, window and the other selection captures doing nothing and then showing &amp;quot;The screen couldn&amp;#x27;t be captured&amp;quot; (since beta.7, on all platforms).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.10-11/ShotLama-0.1.0-beta.10-11-macos-universal.dmg" length="94308922" type="application/octet-stream" sparkle:edSignature="Csid55Nr/INxdO6p9LZhqLkzulAyvnmsnBLADekDyITAbeU6ovqYxo2Jx+0E6GFShstKKM++IIgGh1Ti8/8mBQ==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.9</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.9</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Fixed &amp;quot;The screen couldn&amp;#x27;t be captured&amp;quot; appearing after a few captures, especially with large or several displays. Restarting ShotLama no longer needed.&lt;/li&gt;&lt;li&gt;A capture that fails once no longer blocks every later capture until ShotLama restarts.&lt;/li&gt;&lt;li&gt;Quick Access: drag the strip below a preview to move the previews anywhere on the screen.&lt;/li&gt;&lt;li&gt;macOS: Check for Updates… no longer shows &amp;quot;Update Error&amp;quot;. Install this version by hand once; from then on ShotLama updates itself.&lt;/li&gt;&lt;li&gt;macOS: the opened disk image shows the ShotLama icon.&lt;/li&gt;&lt;li&gt;Diagnostics now record failures, so an exported diagnostics log shows what went wrong.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.9-10/ShotLama-0.1.0-beta.9-10-macos-universal.dmg" length="94309412" type="application/octet-stream" sparkle:edSignature="M9C67Pf7x98jcCtqH4zyBgRxlBdtVFU3xB/EhEU4Gkgv0koRqhCkH67FdLkh+36M8BzADXRWh37bBZExoRPBAw==" />
     </item>
   </channel>
 </rss>
