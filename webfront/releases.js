@@ -37,7 +37,7 @@
     AppImage: { name: ["AppImage", "AppImage"], hint: ["One portable file", "Eine portable Datei"], icon: "platform/appimage" },
     deb: { name: ["DEB package", "DEB-Paket"], hint: ["Debian, Ubuntu and derivatives", "Debian, Ubuntu und Derivate"], icon: "platform/debian" },
     rpm: { name: ["RPM package", "RPM-Paket"], hint: ["Fedora and other RPM-based distributions", "Fedora und andere RPM-basierte Distributionen"], icon: "platform/fedora" },
-    "pkg.tar.zst": { name: ["Arch package", "Arch-Paket"], hint: ["Arch Linux, Omarchy and derivatives (pacman -U)", "Arch Linux, Omarchy und Derivate (pacman -U)"], icon: "icons/package" },
+    "pkg.tar.zst": { name: ["Arch package", "Arch-Paket"], hint: ["Arch Linux, Omarchy and derivatives", "Arch Linux, Omarchy und Derivate"], icon: "icons/package" },
     "tar.gz": { name: ["Tarball", "Tarball"], hint: ["Portable archive", "Portables Archiv"], icon: "platform/archive" },
   };
 
@@ -100,11 +100,23 @@
     return formats[platform].find((format) => present.includes(format)) || null;
   }
 
-  function copyChecksum(button, asset) {
-    const restore = () => { button.textContent = "SHA-256"; };
+  function installCommand(asset) {
+    switch (asset.format) {
+      case "AppImage": return `chmod +x ${asset.file} && ./${asset.file}`;
+      case "deb": return `sudo apt install ./${asset.file}`;
+      case "rpm": return `sudo dnf install ./${asset.file}`;
+      case "pkg.tar.zst": return `sudo pacman -U ./${asset.file}`;
+      case "tar.gz": return `tar -xzf ${asset.file}`;
+      case "flatpak": return `flatpak install --user ./${asset.file}`;
+      default: return null;
+    }
+  }
+
+  function copyValue(button, label, value) {
+    const restore = () => { button.textContent = label; };
     const done = (text) => { button.textContent = text; setTimeout(restore, 1600); };
-    if (!navigator.clipboard) { window.prompt("SHA-256", asset.sha256); return; }
-    navigator.clipboard.writeText(asset.sha256).then(() => done(t("Copied", "Kopiert")), () => done(t("Failed", "Fehlgeschlagen")));
+    if (!navigator.clipboard) { window.prompt(label, value); return; }
+    navigator.clipboard.writeText(value).then(() => done(t("Copied", "Kopiert")), () => done(t("Failed", "Fehlgeschlagen")));
   }
 
   function assetRow(asset, suggested) {
@@ -126,13 +138,27 @@
       sha.type = "button";
       sha.title = asset.sha256;
       sha.setAttribute("aria-label", t(`Copy the SHA-256 checksum of ${asset.file}`, `SHA-256-Prüfsumme von ${asset.file} kopieren`));
-      sha.addEventListener("click", () => copyChecksum(sha, asset));
+      sha.addEventListener("click", () => copyValue(sha, "SHA-256", asset.sha256));
       tail.append(sha);
     }
     const get = element("span", "asset-get");
     get.append(icon("assets/icons/download.svg"));
     tail.append(get);
     row.append(icons, text, meta, tail);
+    const command = installCommand(asset);
+    if (command) {
+      const bar = element("div", "asset-cmd");
+      const label = element("span", "asset-cmd-label", "Shell");
+      const code = element("code", "", command);
+      code.title = command;
+      const copyLabel = t("Copy", "Kopieren");
+      const copy = element("button", "sha", copyLabel);
+      copy.type = "button";
+      copy.setAttribute("aria-label", t(`Copy the install command for ${asset.file}`, `Installationsbefehl für ${asset.file} kopieren`));
+      copy.addEventListener("click", () => copyValue(copy, copyLabel, command));
+      bar.append(label, code, copy);
+      row.append(bar);
+    }
     return row;
   }
 

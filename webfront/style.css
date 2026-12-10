@@ -743,6 +743,18 @@ html:not(.js) .lang-switch:has(button) { display: none; }
    row's link overlay, so it must let clicks through to the link. */
 .asset-get { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); pointer-events: none; }
 .asset.suggested .asset-get { background: var(--accent); color: var(--on-accent); }
+/* Sits above the row's stretched download link so the command can be copied
+   or selected without triggering a download. */
+.asset-cmd {
+  position: relative; z-index: 1; grid-column: 1 / -1;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center;
+  margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--line);
+}
+.asset-cmd-label { color: var(--ink-muted); font-size: 11px; font-weight: 500; }
+.asset-cmd code {
+  min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--ink); font: 11px var(--font-mono);
+}
 .platform-empty { margin: 14px 0 0; padding: 12px; border-radius: 12px; background: var(--pane-alt); font-size: 13.5px; }
 .download-extra { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
 .latest-notes, .verify { padding: 20px 22px; border-radius: 18px; background: var(--pane); box-shadow: var(--shadow-pane); }
