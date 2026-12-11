@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.18</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;The menu bar icon keeps the position you gave it, including with menu bar managers such as Ice, across updates and restarts (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.18-19/ShotLama-0.1.0-beta.18-19-macos-universal.dmg" length="94423195" type="application/octet-stream" sparkle:edSignature="7AwlNN+ZzOvDXikqT9ED2Y9vjiik7tgRaybXMN3PA6zrhsZLvk91E5B3n28l7glQwnMWX4RWMvLqP3orWL9kAA==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.17</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>18</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Saved and exported recordings show their correct length in players and file browsers.&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s filmstrip shows thumbnails along the whole timeline, without black gaps, and loads much faster (Linux).&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s estimated file size is accurate for recordings you export unchanged.&lt;/li&gt;&lt;li&gt;Recordings are ready seconds after you stop them: the Quick Access card, Save, dragging and exporting an unedited recording from the video editor no longer take minutes (Linux).&lt;/li&gt;&lt;li&gt;Saving or dragging a recording, or recording again, while the video editor is open no longer fails with &amp;quot;history.busy&amp;quot;.&lt;/li&gt;&lt;li&gt;A recording no longer keeps a second copy on disk until the next start.&lt;/li&gt;&lt;li&gt;Linux: when a fullscreen recording has no room for the recording controls, they show during the countdown with a hint, and &amp;quot;Saving…&amp;quot; appears after you stop. Click ShotLama&amp;#x27;s status icon to stop a recording.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.14-15/ShotLama-0.1.0-beta.14-15-macos-universal.dmg" length="94421312" type="application/octet-stream" sparkle:edSignature="dQLAUTAI+CgS8qFRySIEwMl8sJXbfBwapT3ipRioMTjO763E0eJPMqThqzpxtHEX0wAW+KbDK41evNuwoiPaAw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.13</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Deleting a screenshot after editing it works again instead of failing with &amp;quot;Cleanup could not finish&amp;quot;, and its Annotate window closes.&lt;/li&gt;&lt;li&gt;After a start with several interrupted recordings that could not be recovered, ShotLama shows one message instead of one per recording.&lt;/li&gt;&lt;li&gt;macOS: the Wallpaper background now really shows your desktop picture instead of black.&lt;/li&gt;&lt;li&gt;Fixed ShotLama crashing in the background when a dock with audio devices is unplugged (Linux).&lt;/li&gt;&lt;li&gt;Capture Window captures only the chosen window, even when other windows cover part of it (Linux: Hyprland and Sway). On GNOME and KDE, Capture Window lets you choose the window in the system dialog and captures just that window, without a black frame around it.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.13-14/ShotLama-0.1.0-beta.13-14-macos-universal.dmg" length="94388121" type="application/octet-stream" sparkle:edSignature="PK6Jeqn8TuZMUXa5CtcKM8Fw2xwa6URNpVHnFxHACltwDfJly6/MCxs1MLyxgiwCmVf3jv3OA5nwY6RzmPSlCQ==" />
     </item>
   </channel>
 </rss>
