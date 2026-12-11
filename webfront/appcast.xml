@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.19</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Very long scrolling captures no longer fail at the end and lose the whole image. If ShotLama runs out of room while scrolling, it stops and keeps what it has captured so far.&lt;/li&gt;&lt;li&gt;Recordings can be dragged out of their card again; until now dragging kept saying the video was still being prepared (macOS).&lt;/li&gt;&lt;li&gt;Recordings on Retina displays scaled to 1x are recorded at that size directly, so saving, copying and dragging them is immediate instead of taking about as long as the video itself (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-macos-universal.dmg" length="94427277" type="application/octet-stream" sparkle:edSignature="qi5N8xXhzfxkVbuLjLl2e9uh71/RQc/1W4IOCUs2FtZ0Wu+U5TQ/Au7LfxrCW8n/T2omHqiFlAgIqFnQ5ZNvDg==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.18</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>19</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;The self-timer no longer shows the screenshot animation when its countdown starts.&lt;/li&gt;&lt;li&gt;Recording a full 4K screen no longer stops after a fraction of a second once you have taken a screenshot (Linux). ShotLama also keeps less image data in memory after a capture.&lt;/li&gt;&lt;li&gt;If a recording has to stop on its own, ShotLama now tells you instead of quietly saving a very short video.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-macos-universal.dmg" length="94421783" type="application/octet-stream" sparkle:edSignature="Z5CHp7UM1YYHNPNRK8zwHhkji/PlwSpzrQjIKuiTYpHuS95LgwlQLwq5IFDxaFUN+0DkWk2Nv9l+7IE5H78iBA==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.14</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Saved and exported recordings show their correct length in players and file browsers.&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s filmstrip shows thumbnails along the whole timeline, without black gaps, and loads much faster (Linux).&lt;/li&gt;&lt;li&gt;The video editor&amp;#x27;s estimated file size is accurate for recordings you export unchanged.&lt;/li&gt;&lt;li&gt;Recordings are ready seconds after you stop them: the Quick Access card, Save, dragging and exporting an unedited recording from the video editor no longer take minutes (Linux).&lt;/li&gt;&lt;li&gt;Saving or dragging a recording, or recording again, while the video editor is open no longer fails with &amp;quot;history.busy&amp;quot;.&lt;/li&gt;&lt;li&gt;A recording no longer keeps a second copy on disk until the next start.&lt;/li&gt;&lt;li&gt;Linux: when a fullscreen recording has no room for the recording controls, they show during the countdown with a hint, and &amp;quot;Saving…&amp;quot; appears after you stop. Click ShotLama&amp;#x27;s status icon to stop a recording.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.14-15/ShotLama-0.1.0-beta.14-15-macos-universal.dmg" length="94421312" type="application/octet-stream" sparkle:edSignature="dQLAUTAI+CgS8qFRySIEwMl8sJXbfBwapT3ipRioMTjO763E0eJPMqThqzpxtHEX0wAW+KbDK41evNuwoiPaAw==" />
     </item>
   </channel>
 </rss>
