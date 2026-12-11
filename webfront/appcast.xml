@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.20</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg" length="94437551" type="application/octet-stream" sparkle:edSignature="2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.19</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>20</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;ShotLama&amp;#x27;s status menu works again after the panel restarts, for example after restarting the Omarchy shell; until now its entries did nothing until ShotLama was restarted (Linux).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.16-17/ShotLama-0.1.0-beta.16-17-macos-universal.dmg" length="94421486" type="application/octet-stream" sparkle:edSignature="S/3pIOZOJUM2T5KOdOX/zHoGfh+jCx+sHOm9r6C96KpytioAC0gqmUuw8+kfDpU5m7DPogCB2keiusKIXuhKBg==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.15</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.15</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;The self-timer no longer shows the screenshot animation when its countdown starts.&lt;/li&gt;&lt;li&gt;Recording a full 4K screen no longer stops after a fraction of a second once you have taken a screenshot (Linux). ShotLama also keeps less image data in memory after a capture.&lt;/li&gt;&lt;li&gt;If a recording has to stop on its own, ShotLama now tells you instead of quietly saving a very short video.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-macos-universal.dmg" length="94421783" type="application/octet-stream" sparkle:edSignature="Z5CHp7UM1YYHNPNRK8zwHhkji/PlwSpzrQjIKuiTYpHuS95LgwlQLwq5IFDxaFUN+0DkWk2Nv9l+7IE5H78iBA==" />
     </item>
   </channel>
 </rss>

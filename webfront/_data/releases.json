@@ -3,88 +3,168 @@
     "assets": [
       {
         "architecture": "x86_64",
-        "bytes": 44853752,
-        "file": "ShotLama-0.1.0-beta.19-20-linux-x86_64.AppImage",
+        "bytes": 44857848,
+        "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage",
         "format": "AppImage",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "67f21e7ab54cd09034e16e63996640fb5e997ebdfd28172e2f1dd2a2a1bcc9c6",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-linux-x86_64.AppImage"
+        "sha256": "18fd34aecb9ea1580f924fdd8a1552934283cb7d144ffde2d4391366919e77d5",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage"
       },
       {
         "architecture": "x86_64",
-        "bytes": 48200780,
-        "file": "ShotLama-0.1.0-beta.19-20-linux-x86_64.deb",
+        "bytes": 48205808,
+        "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.deb",
         "format": "deb",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "18d7f884558599c9926701d4ba8d7cf74a0ef926e48a725650cea7159c23b8b9",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-linux-x86_64.deb"
+        "sha256": "b25644097b1214c4c6e58b0842543873cdcfbbe925a8c41b392799bad30f38b4",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.deb"
       },
       {
         "architecture": "x86_64",
-        "bytes": 36039896,
-        "file": "ShotLama-0.1.0-beta.19-20-linux-x86_64.pkg.tar.zst",
+        "bytes": 36043980,
+        "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst",
         "format": "pkg.tar.zst",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "ee54516018dfc2e89a5fba5e0f80e51d7bb9c6f44fcbfd0534f5f460398bf996",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-linux-x86_64.pkg.tar.zst"
+        "sha256": "793f2e185fda94b0b34f0a71f347d523de31a4e8974f995c038d4cdbf5b8b6f3",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst"
       },
       {
         "architecture": "x86_64",
-        "bytes": 36133467,
-        "file": "ShotLama-0.1.0-beta.19-20-linux-x86_64.rpm",
+        "bytes": 36136918,
+        "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm",
         "format": "rpm",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "ea5e5f6391df94cd9877b49b97be482a41ddf4d2830f40748f5aa9f9bc0c4fde",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-linux-x86_64.rpm"
+        "sha256": "0f7f71f1b09aea36ee57aaf94f885a294907c555a2291736de34a0976eefa100",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm"
       },
       {
         "architecture": "x86_64",
-        "bytes": 48168273,
-        "file": "ShotLama-0.1.0-beta.19-20-linux-x86_64.tar.gz",
+        "bytes": 48173794,
+        "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz",
         "format": "tar.gz",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "7640a7271cc5136da06501adaba44612a2d9903bd291f62c36a294c35421f3f6",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-linux-x86_64.tar.gz"
+        "sha256": "8e29a6b81461066738979656ed1b39f7bee9405408cbf645bb1611d11c0193da",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz"
       },
       {
         "architecture": "universal",
-        "bytes": 94427277,
-        "file": "ShotLama-0.1.0-beta.19-20-macos-universal.dmg",
+        "bytes": 94437551,
+        "file": "ShotLama-0.1.0-beta.20-21-macos-universal.dmg",
         "format": "dmg",
         "minimum_system": "macOS 14",
         "platform": "macos",
-        "sha256": "755e0d7f0ffb82da5f79cb4aed398ac8f92388389435fd05c1e3351d521fd53a",
-        "update_signature": "qi5N8xXhzfxkVbuLjLl2e9uh71/RQc/1W4IOCUs2FtZ0Wu+U5TQ/Au7LfxrCW8n/T2omHqiFlAgIqFnQ5ZNvDg==",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-macos-universal.dmg"
+        "sha256": "4eefba3cd1f10ab8eb446f0908e798ff93997f2639ada9e8c7a1956c756f44c5",
+        "update_signature": "2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg"
       },
       {
         "architecture": "x86_64",
         "bytes": 30637875,
-        "file": "ShotLama-0.1.0-beta.19-20-windows-x86_64.msi",
+        "file": "ShotLama-0.1.0-beta.20-21-windows-x86_64.msi",
         "format": "msi",
         "minimum_system": "Windows 10 1809",
         "platform": "windows",
-        "sha256": "57261d46ea3253234141701400f2aae1d9a67d092772e803a5910193fa3c0e28",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-windows-x86_64.msi"
+        "sha256": "2dd736aadabe07b874858c7777b971c93392e1e819c9fb56ff95f0bdb9954937",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-windows-x86_64.msi"
       }
     ],
-    "build": 20,
+    "build": 21,
     "channel": "beta",
     "notes": [
-      "Very long scrolling captures no longer fail at the end and lose the whole image. If ShotLama runs out of room while scrolling, it stops and keeps what it has captured so far.",
-      "Recordings can be dragged out of their card again; until now dragging kept saying the video was still being prepared (macOS).",
-      "Recordings on Retina displays scaled to 1x are recorded at that size directly, so saving, copying and dragging them is immediate instead of taking about as long as the video itself (macOS)."
+      "Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows)."
     ],
-    "tag": "v0.1.0-beta.19-20",
-    "version": "0.1.0-beta.19"
+    "tag": "v0.1.0-beta.20-21",
+    "version": "0.1.0-beta.20"
   },
   "product": "ShotLama",
   "releases": [
+    {
+      "assets": [
+        {
+          "architecture": "x86_64",
+          "bytes": 44857848,
+          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage",
+          "format": "AppImage",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "18fd34aecb9ea1580f924fdd8a1552934283cb7d144ffde2d4391366919e77d5",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 48205808,
+          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.deb",
+          "format": "deb",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "b25644097b1214c4c6e58b0842543873cdcfbbe925a8c41b392799bad30f38b4",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.deb"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 36043980,
+          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst",
+          "format": "pkg.tar.zst",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "793f2e185fda94b0b34f0a71f347d523de31a4e8974f995c038d4cdbf5b8b6f3",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 36136918,
+          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm",
+          "format": "rpm",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "0f7f71f1b09aea36ee57aaf94f885a294907c555a2291736de34a0976eefa100",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 48173794,
+          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz",
+          "format": "tar.gz",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "8e29a6b81461066738979656ed1b39f7bee9405408cbf645bb1611d11c0193da",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz"
+        },
+        {
+          "architecture": "universal",
+          "bytes": 94437551,
+          "file": "ShotLama-0.1.0-beta.20-21-macos-universal.dmg",
+          "format": "dmg",
+          "minimum_system": "macOS 14",
+          "platform": "macos",
+          "sha256": "4eefba3cd1f10ab8eb446f0908e798ff93997f2639ada9e8c7a1956c756f44c5",
+          "update_signature": "2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 30637875,
+          "file": "ShotLama-0.1.0-beta.20-21-windows-x86_64.msi",
+          "format": "msi",
+          "minimum_system": "Windows 10 1809",
+          "platform": "windows",
+          "sha256": "2dd736aadabe07b874858c7777b971c93392e1e819c9fb56ff95f0bdb9954937",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-windows-x86_64.msi"
+        }
+      ],
+      "build": 21,
+      "channel": "beta",
+      "notes": [
+        "Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows)."
+      ],
+      "tag": "v0.1.0-beta.20-21",
+      "version": "0.1.0-beta.20"
+    },
     {
       "assets": [
         {
@@ -415,90 +495,6 @@
       ],
       "tag": "v0.1.0-beta.16-17",
       "version": "0.1.0-beta.16"
-    },
-    {
-      "assets": [
-        {
-          "architecture": "x86_64",
-          "bytes": 44845560,
-          "file": "ShotLama-0.1.0-beta.15-16-linux-x86_64.AppImage",
-          "format": "AppImage",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "2d535a5f86b7604cb101aa0653a80b7b9c3aeaf16c4d11ce314f5b13b1d0999b",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-linux-x86_64.AppImage"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 48189654,
-          "file": "ShotLama-0.1.0-beta.15-16-linux-x86_64.deb",
-          "format": "deb",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "85b9a75405ae1649a06eceb1ab145da8ed371ea0fe48395e5cfa7d00bd655188",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-linux-x86_64.deb"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 36031265,
-          "file": "ShotLama-0.1.0-beta.15-16-linux-x86_64.pkg.tar.zst",
-          "format": "pkg.tar.zst",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "372b04f0fbc29e88f72aa5b711ac083f43ec8e96ce3fb1b3fecca68eae812dac",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-linux-x86_64.pkg.tar.zst"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 36124735,
-          "file": "ShotLama-0.1.0-beta.15-16-linux-x86_64.rpm",
-          "format": "rpm",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "ca04f026b1a00341c49cf9a632849301a35d3ffd9f0a8ae5de8cd50291d86388",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-linux-x86_64.rpm"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 48158666,
-          "file": "ShotLama-0.1.0-beta.15-16-linux-x86_64.tar.gz",
-          "format": "tar.gz",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "fcecb2df246913a6470c7b885c604d41369c9dbd517f401307db784f60b29144",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-linux-x86_64.tar.gz"
-        },
-        {
-          "architecture": "universal",
-          "bytes": 94421783,
-          "file": "ShotLama-0.1.0-beta.15-16-macos-universal.dmg",
-          "format": "dmg",
-          "minimum_system": "macOS 14",
-          "platform": "macos",
-          "sha256": "0fa83e8d2630421aca9b8f97bec708e9cde450c0dd5b3c10ca18b6a8878cb790",
-          "update_signature": "Z5CHp7UM1YYHNPNRK8zwHhkji/PlwSpzrQjIKuiTYpHuS95LgwlQLwq5IFDxaFUN+0DkWk2Nv9l+7IE5H78iBA==",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-macos-universal.dmg"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 30637875,
-          "file": "ShotLama-0.1.0-beta.15-16-windows-x86_64.msi",
-          "format": "msi",
-          "minimum_system": "Windows 10 1809",
-          "platform": "windows",
-          "sha256": "4a2b150376de44faa307f78f6a1a1624eb2bb36dbe3ffce5a30fc768cdd090de",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.15-16/ShotLama-0.1.0-beta.15-16-windows-x86_64.msi"
-        }
-      ],
-      "build": 16,
-      "channel": "beta",
-      "notes": [
-        "The self-timer no longer shows the screenshot animation when its countdown starts.",
-        "Recording a full 4K screen no longer stops after a fraction of a second once you have taken a screenshot (Linux). ShotLama also keeps less image data in memory after a capture.",
-        "If a recording has to stop on its own, ShotLama now tells you instead of quietly saving a very short video."
-      ],
-      "tag": "v0.1.0-beta.15-16",
-      "version": "0.1.0-beta.15"
     }
   ],
   "schema_version": 1
