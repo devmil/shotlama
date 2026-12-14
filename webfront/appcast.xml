@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.22</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Dragging a screen recording out of its Quick Access card no longer makes ShotLama quit unexpectedly (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.22-23/ShotLama-0.1.0-beta.22-23-macos-universal.dmg" length="94759395" type="application/octet-stream" sparkle:edSignature="r1YvaAgQUJOwhuRZ9zjfAIneO7RjT9eZ/UePMURXZQ+lPK4UuNai72mWnwOQ8Z/KR1A4M2T44Q6qA1FxztK0BQ==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.21</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>22</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;The menu bar icon keeps the position you gave it, including with menu bar managers such as Ice, across updates and restarts (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.18-19/ShotLama-0.1.0-beta.18-19-macos-universal.dmg" length="94423195" type="application/octet-stream" sparkle:edSignature="7AwlNN+ZzOvDXikqT9ED2Y9vjiik7tgRaybXMN3PA6zrhsZLvk91E5B3n28l7glQwnMWX4RWMvLqP3orWL9kAA==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.17</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.17</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Launching ShotLama at login now keeps retrying until the desktop panel is ready, so the status icon appears on Omarchy and other Wayland desktops instead of staying missing until restart (Linux).&lt;/li&gt;&lt;li&gt;The download page now shows copyable shell install commands for Linux packages (Arch, DEB, RPM, AppImage and tarball).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.17-18/ShotLama-0.1.0-beta.17-18-macos-universal.dmg" length="94422420" type="application/octet-stream" sparkle:edSignature="pb3JBIXEXhXoKwmgOkhojk7p0wdDSnRhWtQCi3UKc8BO+lg/MIJn+A9Fp8wehQRSW90woLjq8cU88mmZOb9vAw==" />
     </item>
   </channel>
 </rss>
