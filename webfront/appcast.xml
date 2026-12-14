@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.23</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;The video editor&amp;#x27;s back and forward 1 second buttons (and Shift+Left/Right) stop at the start and end of the cut range instead of being ignored there. If playback stops responding, the editor now says so instead of silently ignoring clicks (Linux).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.23-24/ShotLama-0.1.0-beta.23-24-macos-universal.dmg" length="94766576" type="application/octet-stream" sparkle:edSignature="e3WqYcD0FiHdUvzWcRaE4OVqbUbt2sVldeoJU9aSQ4e+T4B1CbBVIyjjqdFXQYJa7F/ImD9+nXU2JDtMdbOmDQ==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.22</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>23</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Very long scrolling captures no longer fail at the end and lose the whole image. If ShotLama runs out of room while scrolling, it stops and keeps what it has captured so far.&lt;/li&gt;&lt;li&gt;Recordings can be dragged out of their card again; until now dragging kept saying the video was still being prepared (macOS).&lt;/li&gt;&lt;li&gt;Recordings on Retina displays scaled to 1x are recorded at that size directly, so saving, copying and dragging them is immediate instead of taking about as long as the video itself (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-macos-universal.dmg" length="94427277" type="application/octet-stream" sparkle:edSignature="qi5N8xXhzfxkVbuLjLl2e9uh71/RQc/1W4IOCUs2FtZ0Wu+U5TQ/Au7LfxrCW8n/T2omHqiFlAgIqFnQ5ZNvDg==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.18</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.18</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;The menu bar icon keeps the position you gave it, including with menu bar managers such as Ice, across updates and restarts (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.18-19/ShotLama-0.1.0-beta.18-19-macos-universal.dmg" length="94423195" type="application/octet-stream" sparkle:edSignature="7AwlNN+ZzOvDXikqT9ED2Y9vjiik7tgRaybXMN3PA6zrhsZLvk91E5B3n28l7glQwnMWX4RWMvLqP3orWL9kAA==" />
     </item>
   </channel>
 </rss>
