@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.21</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Screen recordings on Linux are encoded on the graphics card (VA-API, NVENC and others where available), with the screen handed over without a copy where the compositor allows it: much lower CPU use and smooth 4K recording. System audio no longer sounds choppy (Linux).&lt;/li&gt;&lt;li&gt;The video editor plays, seeks and trims smoothly on long and 4K recordings: dragging the trim handles follows instantly, you can drag across the timeline to select a range, and the filmstrip keeps its pictures when the window is resized (Linux).&lt;/li&gt;&lt;li&gt;Exporting a video is several times faster when the graphics card can decode and encode it, respects the trimmed range exactly, and shows a progress bar with the time left (Linux).&lt;/li&gt;&lt;li&gt;Scrolling captures are much more reliable when you scroll by hand: ShotLama now looks about 25 times a second instead of 2.5, so fast wheel, touchpad and flick scrolling still join seamlessly. Playing videos, animations, hover highlights and floating buttons on the page no longer break the join, a briefly unreadable frame no longer adds a gap, and buttons fixed near the bottom edge no longer repeat down the image.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.21-22/ShotLama-0.1.0-beta.21-22-macos-universal.dmg" length="94512502" type="application/octet-stream" sparkle:edSignature="yD5l7OfTjgBRCHnzyxM47Cw9ySAC/RZZtpq8yN2yL0MnnbhOKtCh/QvFnanDz5H5T8I1KXXX4xMOuVBZBa/yAA==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.20</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>21</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Launching ShotLama at login now keeps retrying until the desktop panel is ready, so the status icon appears on Omarchy and other Wayland desktops instead of staying missing until restart (Linux).&lt;/li&gt;&lt;li&gt;The download page now shows copyable shell install commands for Linux packages (Arch, DEB, RPM, AppImage and tarball).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.17-18/ShotLama-0.1.0-beta.17-18-macos-universal.dmg" length="94422420" type="application/octet-stream" sparkle:edSignature="pb3JBIXEXhXoKwmgOkhojk7p0wdDSnRhWtQCi3UKc8BO+lg/MIJn+A9Fp8wehQRSW90woLjq8cU88mmZOb9vAw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.16</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.16</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;ShotLama&amp;#x27;s status menu works again after the panel restarts, for example after restarting the Omarchy shell; until now its entries did nothing until ShotLama was restarted (Linux).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.16-17/ShotLama-0.1.0-beta.16-17-macos-universal.dmg" length="94421486" type="application/octet-stream" sparkle:edSignature="S/3pIOZOJUM2T5KOdOX/zHoGfh+jCx+sHOm9r6C96KpytioAC0gqmUuw8+kfDpU5m7DPogCB2keiusKIXuhKBg==" />
     </item>
   </channel>
 </rss>
