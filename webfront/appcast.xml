@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.24</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Open, Save As and Export now use your desktop&amp;#x27;s own file dialog, for example on Omarchy and other Wayland desktops, instead of a plain built-in one (Linux).&lt;/li&gt;&lt;li&gt;Saving to a file whose name contains a percent sign or similar characters now saves it under exactly that name.&lt;/li&gt;&lt;li&gt;ShotLama now uses Qt 6.12, and the Mac version needs macOS 14.4 or later.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-macos-universal.dmg" length="99757203" type="application/octet-stream" sparkle:edSignature="GiiFNIflfmv0EFkBWuK24yaTqfiw1W+5UQ3Sm5CVh1w3aWOS/C2FYyTGipSdon8bSUy/G38tyjD0KwF6T2djCw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.23</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>24</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg" length="94437551" type="application/octet-stream" sparkle:edSignature="2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.19</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.19</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Very long scrolling captures no longer fail at the end and lose the whole image. If ShotLama runs out of room while scrolling, it stops and keeps what it has captured so far.&lt;/li&gt;&lt;li&gt;Recordings can be dragged out of their card again; until now dragging kept saying the video was still being prepared (macOS).&lt;/li&gt;&lt;li&gt;Recordings on Retina displays scaled to 1x are recorded at that size directly, so saving, copying and dragging them is immediate instead of taking about as long as the video itself (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.19-20/ShotLama-0.1.0-beta.19-20-macos-universal.dmg" length="94427277" type="application/octet-stream" sparkle:edSignature="qi5N8xXhzfxkVbuLjLl2e9uh71/RQc/1W4IOCUs2FtZ0Wu+U5TQ/Au7LfxrCW8n/T2omHqiFlAgIqFnQ5ZNvDg==" />
     </item>
   </channel>
 </rss>
