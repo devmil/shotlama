@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.25</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;A new screen recording is ready to drag out of its Quick Access card much sooner, and the card shows a small spinner while it gets ready.&lt;/li&gt;&lt;li&gt;Windows follow the edge smoothly while you resize them, instead of lagging behind the window border (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-macos-universal.dmg" length="99803255" type="application/octet-stream" sparkle:edSignature="FBMFb3LM6pq2ijtAxjrtbci2erh0FXr0bGRhaChgTbBrJa1KQp8uLoxNdpf5LjwXiWTUT5jxg/KqUs5dcQGqBw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.24</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>25</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Screen recordings on Linux are encoded on the graphics card (VA-API, NVENC and others where available), with the screen handed over without a copy where the compositor allows it: much lower CPU use and smooth 4K recording. System audio no longer sounds choppy (Linux).&lt;/li&gt;&lt;li&gt;The video editor plays, seeks and trims smoothly on long and 4K recordings: dragging the trim handles follows instantly, you can drag across the timeline to select a range, and the filmstrip keeps its pictures when the window is resized (Linux).&lt;/li&gt;&lt;li&gt;Exporting a video is several times faster when the graphics card can decode and encode it, respects the trimmed range exactly, and shows a progress bar with the time left (Linux).&lt;/li&gt;&lt;li&gt;Scrolling captures are much more reliable when you scroll by hand: ShotLama now looks about 25 times a second instead of 2.5, so fast wheel, touchpad and flick scrolling still join seamlessly. Playing videos, animations, hover highlights and floating buttons on the page no longer break the join, a briefly unreadable frame no longer adds a gap, and buttons fixed near the bottom edge no longer repeat down the image.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.21-22/ShotLama-0.1.0-beta.21-22-macos-universal.dmg" length="94512502" type="application/octet-stream" sparkle:edSignature="yD5l7OfTjgBRCHnzyxM47Cw9ySAC/RZZtpq8yN2yL0MnnbhOKtCh/QvFnanDz5H5T8I1KXXX4xMOuVBZBa/yAA==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.20</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.20</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg" length="94437551" type="application/octet-stream" sparkle:edSignature="2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==" />
     </item>
   </channel>
 </rss>

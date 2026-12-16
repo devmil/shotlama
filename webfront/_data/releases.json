@@ -3,88 +3,170 @@
     "assets": [
       {
         "architecture": "x86_64",
-        "bytes": 47143416,
-        "file": "ShotLama-0.1.0-beta.24-25-linux-x86_64.AppImage",
+        "bytes": 47155704,
+        "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.AppImage",
         "format": "AppImage",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "87b4edf62608e031ad31cd987eabd0d337aa1122e4ab08d274301cc873d136b3",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-linux-x86_64.AppImage"
+        "sha256": "204e14dffe5e68138650d3cb9910a778d398e1d85c7276217b8712e79e8578e4",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.AppImage"
       },
       {
         "architecture": "x86_64",
-        "bytes": 50973018,
-        "file": "ShotLama-0.1.0-beta.24-25-linux-x86_64.deb",
+        "bytes": 50995822,
+        "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.deb",
         "format": "deb",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "b86fbea1fda6c2a67043e786c0128487ed55f99a2ea4e6a4036e1312a049dad4",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-linux-x86_64.deb"
+        "sha256": "4f01f21b03700daf4485e21ee01088d8383537af4a273d1bf7d36cf2e543fb45",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.deb"
       },
       {
         "architecture": "x86_64",
-        "bytes": 37648775,
-        "file": "ShotLama-0.1.0-beta.24-25-linux-x86_64.pkg.tar.zst",
+        "bytes": 37662952,
+        "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.pkg.tar.zst",
         "format": "pkg.tar.zst",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "39dc33a23b6021a45ecdea663aa5c57be4517c690aba10a715b530b118192194",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-linux-x86_64.pkg.tar.zst"
+        "sha256": "539f98789a6dc97a0852a25c9fe799bc3e8883cde715d2d23ac835ce81d07fdb",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.pkg.tar.zst"
       },
       {
         "architecture": "x86_64",
-        "bytes": 37743875,
-        "file": "ShotLama-0.1.0-beta.24-25-linux-x86_64.rpm",
+        "bytes": 37761057,
+        "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.rpm",
         "format": "rpm",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "8a959b13ba5e97c21dc799aa4b5839e663131b7eefd7cc7834222640c3229d0a",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-linux-x86_64.rpm"
+        "sha256": "a3094169a2284a6aa3570b44e231b5a74e44d423fe92bb08d52b58de8c27d5e3",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.rpm"
       },
       {
         "architecture": "x86_64",
-        "bytes": 50946890,
-        "file": "ShotLama-0.1.0-beta.24-25-linux-x86_64.tar.gz",
+        "bytes": 50968046,
+        "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.tar.gz",
         "format": "tar.gz",
         "minimum_system": "glibc 2.39",
         "platform": "linux",
-        "sha256": "6ac2e834876dc2c4b6607de08bf32983f506024937c7987f0d1bb62ff69bd8e2",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-linux-x86_64.tar.gz"
+        "sha256": "981f01cb15ce965d4417ef19e0c4a070bdfd722069338d1cb5ac6a61079bbd63",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.tar.gz"
       },
       {
         "architecture": "universal",
-        "bytes": 99757203,
-        "file": "ShotLama-0.1.0-beta.24-25-macos-universal.dmg",
+        "bytes": 99803255,
+        "file": "ShotLama-0.1.0-beta.25-26-macos-universal.dmg",
         "format": "dmg",
         "minimum_system": "macOS 14.4",
         "platform": "macos",
-        "sha256": "095ff31f35204c5b5cd51f79295a152b83de4c50099a78419a86476c4fcd5777",
-        "update_signature": "GiiFNIflfmv0EFkBWuK24yaTqfiw1W+5UQ3Sm5CVh1w3aWOS/C2FYyTGipSdon8bSUy/G38tyjD0KwF6T2djCw==",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-macos-universal.dmg"
+        "sha256": "87551ad6f3b9a65240a095b928ce41f8eff478242b7b6433813bf702dedf83d0",
+        "update_signature": "FBMFb3LM6pq2ijtAxjrtbci2erh0FXr0bGRhaChgTbBrJa1KQp8uLoxNdpf5LjwXiWTUT5jxg/KqUs5dcQGqBw==",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-macos-universal.dmg"
       },
       {
         "architecture": "x86_64",
         "bytes": 32194931,
-        "file": "ShotLama-0.1.0-beta.24-25-windows-x86_64.msi",
+        "file": "ShotLama-0.1.0-beta.25-26-windows-x86_64.msi",
         "format": "msi",
         "minimum_system": "Windows 10 1809",
         "platform": "windows",
-        "sha256": "5a33920c1d018d494ca0cdf43bf2164b75bb3974dc9e67afe0d709a414c321cb",
-        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-windows-x86_64.msi"
+        "sha256": "58c02fc3aa8419ad505ba917c153daa8c56688a3d99e58e3d3f8ba94646a012d",
+        "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-windows-x86_64.msi"
       }
     ],
-    "build": 25,
+    "build": 26,
     "channel": "beta",
     "notes": [
-      "Open, Save As and Export now use your desktop's own file dialog, for example on Omarchy and other Wayland desktops, instead of a plain built-in one (Linux).",
-      "Saving to a file whose name contains a percent sign or similar characters now saves it under exactly that name.",
-      "ShotLama now uses Qt 6.12, and the Mac version needs macOS 14.4 or later."
+      "A new screen recording is ready to drag out of its Quick Access card much sooner, and the card shows a small spinner while it gets ready.",
+      "Windows follow the edge smoothly while you resize them, instead of lagging behind the window border (Linux on Wayland)."
     ],
-    "tag": "v0.1.0-beta.24-25",
-    "version": "0.1.0-beta.24"
+    "tag": "v0.1.0-beta.25-26",
+    "version": "0.1.0-beta.25"
   },
   "product": "ShotLama",
   "releases": [
+    {
+      "assets": [
+        {
+          "architecture": "x86_64",
+          "bytes": 47155704,
+          "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.AppImage",
+          "format": "AppImage",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "204e14dffe5e68138650d3cb9910a778d398e1d85c7276217b8712e79e8578e4",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.AppImage"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 50995822,
+          "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.deb",
+          "format": "deb",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "4f01f21b03700daf4485e21ee01088d8383537af4a273d1bf7d36cf2e543fb45",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.deb"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 37662952,
+          "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.pkg.tar.zst",
+          "format": "pkg.tar.zst",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "539f98789a6dc97a0852a25c9fe799bc3e8883cde715d2d23ac835ce81d07fdb",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.pkg.tar.zst"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 37761057,
+          "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.rpm",
+          "format": "rpm",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "a3094169a2284a6aa3570b44e231b5a74e44d423fe92bb08d52b58de8c27d5e3",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.rpm"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 50968046,
+          "file": "ShotLama-0.1.0-beta.25-26-linux-x86_64.tar.gz",
+          "format": "tar.gz",
+          "minimum_system": "glibc 2.39",
+          "platform": "linux",
+          "sha256": "981f01cb15ce965d4417ef19e0c4a070bdfd722069338d1cb5ac6a61079bbd63",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-linux-x86_64.tar.gz"
+        },
+        {
+          "architecture": "universal",
+          "bytes": 99803255,
+          "file": "ShotLama-0.1.0-beta.25-26-macos-universal.dmg",
+          "format": "dmg",
+          "minimum_system": "macOS 14.4",
+          "platform": "macos",
+          "sha256": "87551ad6f3b9a65240a095b928ce41f8eff478242b7b6433813bf702dedf83d0",
+          "update_signature": "FBMFb3LM6pq2ijtAxjrtbci2erh0FXr0bGRhaChgTbBrJa1KQp8uLoxNdpf5LjwXiWTUT5jxg/KqUs5dcQGqBw==",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-macos-universal.dmg"
+        },
+        {
+          "architecture": "x86_64",
+          "bytes": 32194931,
+          "file": "ShotLama-0.1.0-beta.25-26-windows-x86_64.msi",
+          "format": "msi",
+          "minimum_system": "Windows 10 1809",
+          "platform": "windows",
+          "sha256": "58c02fc3aa8419ad505ba917c153daa8c56688a3d99e58e3d3f8ba94646a012d",
+          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-windows-x86_64.msi"
+        }
+      ],
+      "build": 26,
+      "channel": "beta",
+      "notes": [
+        "A new screen recording is ready to drag out of its Quick Access card much sooner, and the card shows a small spinner while it gets ready.",
+        "Windows follow the edge smoothly while you resize them, instead of lagging behind the window border (Linux on Wayland)."
+      ],
+      "tag": "v0.1.0-beta.25-26",
+      "version": "0.1.0-beta.25"
+    },
     {
       "assets": [
         {
@@ -417,88 +499,6 @@
       ],
       "tag": "v0.1.0-beta.21-22",
       "version": "0.1.0-beta.21"
-    },
-    {
-      "assets": [
-        {
-          "architecture": "x86_64",
-          "bytes": 44857848,
-          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage",
-          "format": "AppImage",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "18fd34aecb9ea1580f924fdd8a1552934283cb7d144ffde2d4391366919e77d5",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.AppImage"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 48205808,
-          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.deb",
-          "format": "deb",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "b25644097b1214c4c6e58b0842543873cdcfbbe925a8c41b392799bad30f38b4",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.deb"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 36043980,
-          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst",
-          "format": "pkg.tar.zst",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "793f2e185fda94b0b34f0a71f347d523de31a4e8974f995c038d4cdbf5b8b6f3",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.pkg.tar.zst"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 36136918,
-          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm",
-          "format": "rpm",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "0f7f71f1b09aea36ee57aaf94f885a294907c555a2291736de34a0976eefa100",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.rpm"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 48173794,
-          "file": "ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz",
-          "format": "tar.gz",
-          "minimum_system": "glibc 2.39",
-          "platform": "linux",
-          "sha256": "8e29a6b81461066738979656ed1b39f7bee9405408cbf645bb1611d11c0193da",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-linux-x86_64.tar.gz"
-        },
-        {
-          "architecture": "universal",
-          "bytes": 94437551,
-          "file": "ShotLama-0.1.0-beta.20-21-macos-universal.dmg",
-          "format": "dmg",
-          "minimum_system": "macOS 14",
-          "platform": "macos",
-          "sha256": "4eefba3cd1f10ab8eb446f0908e798ff93997f2639ada9e8c7a1956c756f44c5",
-          "update_signature": "2Z90SIoVDqeW7VJ/BfMwMQBGWYDUzRQ3l4go8uJjW7G9I3UB1ShLYl678MgrihinYihOwQ3JfXa+cAKZ7S1bCg==",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-macos-universal.dmg"
-        },
-        {
-          "architecture": "x86_64",
-          "bytes": 30637875,
-          "file": "ShotLama-0.1.0-beta.20-21-windows-x86_64.msi",
-          "format": "msi",
-          "minimum_system": "Windows 10 1809",
-          "platform": "windows",
-          "sha256": "2dd736aadabe07b874858c7777b971c93392e1e819c9fb56ff95f0bdb9954937",
-          "url": "https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.20-21/ShotLama-0.1.0-beta.20-21-windows-x86_64.msi"
-        }
-      ],
-      "build": 21,
-      "channel": "beta",
-      "notes": [
-        "Scrolling captures join their frames again on displays with fractional scaling, such as 1.25x or 1.5x; until now every frame was added below the previous one with a gap marker (Linux, Windows)."
-      ],
-      "tag": "v0.1.0-beta.20-21",
-      "version": "0.1.0-beta.20"
     }
   ],
   "schema_version": 1
