@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.26</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;You can now see whether a screenshot is saved: a small check on its Quick Access card, in History and on the editor&amp;#x27;s Save button. After further edits it offers *Update*.&lt;/li&gt;&lt;li&gt;Saving a screenshot again updates its saved file instead of making another copy. Files you moved or changed yourself are never overwritten.&lt;/li&gt;&lt;li&gt;New option *Keep saved files up to date* (on by default): closing the editor updates a screenshot&amp;#x27;s saved file with your latest edits.&lt;/li&gt;&lt;li&gt;History now cleans up old captures automatically, following your &amp;quot;Keep captures&amp;quot; and size settings.&lt;/li&gt;&lt;li&gt;Smoother Quick Access: a new screenshot glides into its card and becomes it, and closed cards slide out of the screen.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.26-27/ShotLama-0.1.0-beta.26-27-macos-universal.dmg" length="99941039" type="application/octet-stream" sparkle:edSignature="8WKCZvDBSkEP7AyEHibCgTuCvj0MXwWg6OuCLOFXPNGctEMMjxMxgL20ipPRTM7YZ/hUmLXzmOmSFfitc+r+Bw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.25</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>26</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Dragging a screen recording out of its Quick Access card no longer makes ShotLama quit unexpectedly (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.22-23/ShotLama-0.1.0-beta.22-23-macos-universal.dmg" length="94759395" type="application/octet-stream" sparkle:edSignature="r1YvaAgQUJOwhuRZ9zjfAIneO7RjT9eZ/UePMURXZQ+lPK4UuNai72mWnwOQ8Z/KR1A4M2T44Q6qA1FxztK0BQ==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.21</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.21</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Screen recordings on Linux are encoded on the graphics card (VA-API, NVENC and others where available), with the screen handed over without a copy where the compositor allows it: much lower CPU use and smooth 4K recording. System audio no longer sounds choppy (Linux).&lt;/li&gt;&lt;li&gt;The video editor plays, seeks and trims smoothly on long and 4K recordings: dragging the trim handles follows instantly, you can drag across the timeline to select a range, and the filmstrip keeps its pictures when the window is resized (Linux).&lt;/li&gt;&lt;li&gt;Exporting a video is several times faster when the graphics card can decode and encode it, respects the trimmed range exactly, and shows a progress bar with the time left (Linux).&lt;/li&gt;&lt;li&gt;Scrolling captures are much more reliable when you scroll by hand: ShotLama now looks about 25 times a second instead of 2.5, so fast wheel, touchpad and flick scrolling still join seamlessly. Playing videos, animations, hover highlights and floating buttons on the page no longer break the join, a briefly unreadable frame no longer adds a gap, and buttons fixed near the bottom edge no longer repeat down the image.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.21-22/ShotLama-0.1.0-beta.21-22-macos-universal.dmg" length="94512502" type="application/octet-stream" sparkle:edSignature="yD5l7OfTjgBRCHnzyxM47Cw9ySAC/RZZtpq8yN2yL0MnnbhOKtCh/QvFnanDz5H5T8I1KXXX4xMOuVBZBa/yAA==" />
     </item>
   </channel>
 </rss>
