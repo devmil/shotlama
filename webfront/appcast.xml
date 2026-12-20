@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.27</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Starting ShotLama automatically at login no longer leaves screen recording unavailable when the desktop portal finishes starting a moment after ShotLama (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.27-28/ShotLama-0.1.0-beta.27-28-macos-universal.dmg" length="99946785" type="application/octet-stream" sparkle:edSignature="y3r3JJG57ZAtfzRhkM2ctT3Gbw0iTLcRDD6nsxHpn5WitO4HAYop4aO9L0urNz3yG5NXVk/CQJOqM9j5YnfDAQ==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.26</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>27</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;The video editor&amp;#x27;s back and forward 1 second buttons (and Shift+Left/Right) stop at the start and end of the cut range instead of being ignored there. If playback stops responding, the editor now says so instead of silently ignoring clicks (Linux).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.23-24/ShotLama-0.1.0-beta.23-24-macos-universal.dmg" length="94766576" type="application/octet-stream" sparkle:edSignature="e3WqYcD0FiHdUvzWcRaE4OVqbUbt2sVldeoJU9aSQ4e+T4B1CbBVIyjjqdFXQYJa7F/ImD9+nXU2JDtMdbOmDQ==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.22</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.22</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Dragging a screen recording out of its Quick Access card no longer makes ShotLama quit unexpectedly (macOS).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.22-23/ShotLama-0.1.0-beta.22-23-macos-universal.dmg" length="94759395" type="application/octet-stream" sparkle:edSignature="r1YvaAgQUJOwhuRZ9zjfAIneO7RjT9eZ/UePMURXZQ+lPK4UuNai72mWnwOQ8Z/KR1A4M2T44Q6qA1FxztK0BQ==" />
     </item>
   </channel>
 </rss>
