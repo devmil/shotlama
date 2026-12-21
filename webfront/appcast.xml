@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.28</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;The tray icon now frames the lama inside camera-viewfinder corners so ShotLama stands out more clearly in the bar.&lt;/li&gt;&lt;li&gt;Dragging to select an area now shows subtle full-screen crosshair guides instead of a zoom loupe, keeping the cursor easy to spot.&lt;/li&gt;&lt;li&gt;On Omarchy, Onboarding and Preferences → Shortcuts now offer a one-click prompt to open your default Omarchy agent (or copy the prompt) to configure ShotLama&amp;#x27;s Hyprland keybindings.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.28-29/ShotLama-0.1.0-beta.28-29-macos-universal.dmg" length="99986144" type="application/octet-stream" sparkle:edSignature="LZPA/23xLqlovNPT/KFUT/k3Jmx8TcJWhyEJrF9itdrNr4zzyhQvk9dhYU+xH7bvWMGcvtE3hAt6wOu6HQcsAw==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.27</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>28</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Open, Save As and Export now use your desktop&amp;#x27;s own file dialog, for example on Omarchy and other Wayland desktops, instead of a plain built-in one (Linux).&lt;/li&gt;&lt;li&gt;Saving to a file whose name contains a percent sign or similar characters now saves it under exactly that name.&lt;/li&gt;&lt;li&gt;ShotLama now uses Qt 6.12, and the Mac version needs macOS 14.4 or later.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-macos-universal.dmg" length="99757203" type="application/octet-stream" sparkle:edSignature="GiiFNIflfmv0EFkBWuK24yaTqfiw1W+5UQ3Sm5CVh1w3aWOS/C2FYyTGipSdon8bSUy/G38tyjD0KwF6T2djCw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.23</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.23</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;The video editor&amp;#x27;s back and forward 1 second buttons (and Shift+Left/Right) stop at the start and end of the cut range instead of being ignored there. If playback stops responding, the editor now says so instead of silently ignoring clicks (Linux).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.23-24/ShotLama-0.1.0-beta.23-24-macos-universal.dmg" length="94766576" type="application/octet-stream" sparkle:edSignature="e3WqYcD0FiHdUvzWcRaE4OVqbUbt2sVldeoJU9aSQ4e+T4B1CbBVIyjjqdFXQYJa7F/ImD9+nXU2JDtMdbOmDQ==" />
     </item>
   </channel>
 </rss>
