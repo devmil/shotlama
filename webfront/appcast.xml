@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.29</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Area capture now shows the full-screen crosshair guides while aiming (before you start dragging) by default, and hides them once you drag. The zoom loupe is now off by default and can still be turned on in Preferences → Capture or with `L`.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.29-30/ShotLama-0.1.0-beta.29-30-macos-universal.dmg" length="99986438" type="application/octet-stream" sparkle:edSignature="g2p4yeL042OieBg2svW73ObMOoB7fqlhth2k33iICxMn2u1SfReLHYrRzdufdt2HhSkFgwI+5FKkzlUtgCeODA==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.28</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>29</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;A new screen recording is ready to drag out of its Quick Access card much sooner, and the card shows a small spinner while it gets ready.&lt;/li&gt;&lt;li&gt;Windows follow the edge smoothly while you resize them, instead of lagging behind the window border (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-macos-universal.dmg" length="99803255" type="application/octet-stream" sparkle:edSignature="FBMFb3LM6pq2ijtAxjrtbci2erh0FXr0bGRhaChgTbBrJa1KQp8uLoxNdpf5LjwXiWTUT5jxg/KqUs5dcQGqBw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.24</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.24</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Open, Save As and Export now use your desktop&amp;#x27;s own file dialog, for example on Omarchy and other Wayland desktops, instead of a plain built-in one (Linux).&lt;/li&gt;&lt;li&gt;Saving to a file whose name contains a percent sign or similar characters now saves it under exactly that name.&lt;/li&gt;&lt;li&gt;ShotLama now uses Qt 6.12, and the Mac version needs macOS 14.4 or later.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.24-25/ShotLama-0.1.0-beta.24-25-macos-universal.dmg" length="99757203" type="application/octet-stream" sparkle:edSignature="GiiFNIflfmv0EFkBWuK24yaTqfiw1W+5UQ3Sm5CVh1w3aWOS/C2FYyTGipSdon8bSUy/G38tyjD0KwF6T2djCw==" />
     </item>
   </channel>
 </rss>
