@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.31</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Clicking *Open System Settings* in the permission dialog or onboarding now navigates straight to the Screen &amp;amp; System Audio Recording pane (and Privacy &amp;amp; Security from Preferences → Permissions) instead of opening the top-level System Settings window (macOS).&lt;/li&gt;&lt;li&gt;After taking a screenshot on macOS, the Quick Access card now stays hidden until the flying screenshot lands in place instead of appearing in front of the animation.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.31-32/ShotLama-0.1.0-beta.31-32-macos-universal.dmg" length="99982516" type="application/octet-stream" sparkle:edSignature="x3tquDbVGL3NxtUYVk/XX2uYXHlxmH35o5I9YxpFZ7S3JaSMK1rWdaWT5bJO/dSFFL/rHrbnmdZZDqY9GU/hAA==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.30</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>31</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;Starting ShotLama automatically at login no longer leaves screen recording unavailable when the desktop portal finishes starting a moment after ShotLama (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.27-28/ShotLama-0.1.0-beta.27-28-macos-universal.dmg" length="99946785" type="application/octet-stream" sparkle:edSignature="y3r3JJG57ZAtfzRhkM2ctT3Gbw0iTLcRDD6nsxHpn5WitO4HAYop4aO9L0urNz3yG5NXVk/CQJOqM9j5YnfDAQ==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.26</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.26</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;You can now see whether a screenshot is saved: a small check on its Quick Access card, in History and on the editor&amp;#x27;s Save button. After further edits it offers *Update*.&lt;/li&gt;&lt;li&gt;Saving a screenshot again updates its saved file instead of making another copy. Files you moved or changed yourself are never overwritten.&lt;/li&gt;&lt;li&gt;New option *Keep saved files up to date* (on by default): closing the editor updates a screenshot&amp;#x27;s saved file with your latest edits.&lt;/li&gt;&lt;li&gt;History now cleans up old captures automatically, following your &amp;quot;Keep captures&amp;quot; and size settings.&lt;/li&gt;&lt;li&gt;Smoother Quick Access: a new screenshot glides into its card and becomes it, and closed cards slide out of the screen.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.26-27/ShotLama-0.1.0-beta.26-27-macos-universal.dmg" length="99941039" type="application/octet-stream" sparkle:edSignature="8WKCZvDBSkEP7AyEHibCgTuCvj0MXwWg6OuCLOFXPNGctEMMjxMxgL20ipPRTM7YZ/hUmLXzmOmSFfitc+r+Bw==" />
     </item>
   </channel>
 </rss>
