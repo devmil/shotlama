@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.30</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;Made the aiming crosshair lines much lighter and thinner (paired 1-physical-pixel hairlines instead of a 3 px halo) so they gently guide your eye to the cursor without visually crowding the screen.&lt;/li&gt;&lt;li&gt;In All-in-One (and recording/scrolling/adjust) mode, pressing `Space` to pick a window now selects that window&amp;#x27;s bounds and keeps the capture bar open so you can choose Screenshot, Record, GIF, Scroll, or Text instead of immediately taking a screenshot.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.30-31/ShotLama-0.1.0-beta.30-31-macos-universal.dmg" length="99986662" type="application/octet-stream" sparkle:edSignature="HpgUW16e7j/fsOsuWmzOjRoDYqBZsnHzVw3zh7gI2RMBjpQPTJ0kwOVZFa0zGkiYOzx9bxqUjAlPKv80C29FAA==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.29</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>30</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;You can now see whether a screenshot is saved: a small check on its Quick Access card, in History and on the editor&amp;#x27;s Save button. After further edits it offers *Update*.&lt;/li&gt;&lt;li&gt;Saving a screenshot again updates its saved file instead of making another copy. Files you moved or changed yourself are never overwritten.&lt;/li&gt;&lt;li&gt;New option *Keep saved files up to date* (on by default): closing the editor updates a screenshot&amp;#x27;s saved file with your latest edits.&lt;/li&gt;&lt;li&gt;History now cleans up old captures automatically, following your &amp;quot;Keep captures&amp;quot; and size settings.&lt;/li&gt;&lt;li&gt;Smoother Quick Access: a new screenshot glides into its card and becomes it, and closed cards slide out of the screen.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.26-27/ShotLama-0.1.0-beta.26-27-macos-universal.dmg" length="99941039" type="application/octet-stream" sparkle:edSignature="8WKCZvDBSkEP7AyEHibCgTuCvj0MXwWg6OuCLOFXPNGctEMMjxMxgL20ipPRTM7YZ/hUmLXzmOmSFfitc+r+Bw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.25</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.25</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;A new screen recording is ready to drag out of its Quick Access card much sooner, and the card shows a small spinner while it gets ready.&lt;/li&gt;&lt;li&gt;Windows follow the edge smoothly while you resize them, instead of lagging behind the window border (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.25-26/ShotLama-0.1.0-beta.25-26-macos-universal.dmg" length="99803255" type="application/octet-stream" sparkle:edSignature="FBMFb3LM6pq2ijtAxjrtbci2erh0FXr0bGRhaChgTbBrJa1KQp8uLoxNdpf5LjwXiWTUT5jxg/KqUs5dcQGqBw==" />
     </item>
   </channel>
 </rss>
