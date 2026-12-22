@@ -6,6 +6,16 @@
     <description>ShotLama updates for macOS</description>
     <language>en</language>
     <item>
+      <title>ShotLama 0.1.0-beta.32</title>
+      <link>https://devmil.de/shotlama/releases.html</link>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;ul&gt;&lt;li&gt;The video editor can now conceal parts of a recording: press *Conceal* (`B`) and drag over the place. It is pixelated, blurred or blacked out for the whole recording. If the content moves, choose *Moves* and drag the area at each moment; it glides to the new position or jumps there, as you prefer. Markers below the timeline show every position and can be dragged (macOS and Linux).&lt;/li&gt;&lt;li&gt;Copying, saving or dragging a recording with concealed areas always gives out the concealed version. The original stays only in your History.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.32-33/ShotLama-0.1.0-beta.32-33-macos-universal.dmg" length="100285936" type="application/octet-stream" sparkle:edSignature="vKrgT9EYAIzX1rkgAUpxfNWQyD5qqmSowf+VF1z9ID7/oMMtmKaLmYutnS8BX44eN2F6hjadPXxIx0R5i7CFDQ==" />
+    </item>
+    <item>
       <title>ShotLama 0.1.0-beta.31</title>
       <link>https://devmil.de/shotlama/releases.html</link>
       <sparkle:version>32</sparkle:version>
@@ -44,16 +54,6 @@
       <sparkle:channel>beta</sparkle:channel>
       <description>&lt;ul&gt;&lt;li&gt;The tray icon now frames the lama inside camera-viewfinder corners so ShotLama stands out more clearly in the bar.&lt;/li&gt;&lt;li&gt;Dragging to select an area now shows subtle full-screen crosshair guides instead of a zoom loupe, keeping the cursor easy to spot.&lt;/li&gt;&lt;li&gt;On Omarchy, Onboarding and Preferences → Shortcuts now offer a one-click prompt to open your default Omarchy agent (or copy the prompt) to configure ShotLama&amp;#x27;s Hyprland keybindings.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.28-29/ShotLama-0.1.0-beta.28-29-macos-universal.dmg" length="99986144" type="application/octet-stream" sparkle:edSignature="LZPA/23xLqlovNPT/KFUT/k3Jmx8TcJWhyEJrF9itdrNr4zzyhQvk9dhYU+xH7bvWMGcvtE3hAt6wOu6HQcsAw==" />
-    </item>
-    <item>
-      <title>ShotLama 0.1.0-beta.27</title>
-      <link>https://devmil.de/shotlama/releases.html</link>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.27</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <description>&lt;ul&gt;&lt;li&gt;Starting ShotLama automatically at login no longer leaves screen recording unavailable when the desktop portal finishes starting a moment after ShotLama (Linux on Wayland).&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/devmil/shotlama/releases/download/v0.1.0-beta.27-28/ShotLama-0.1.0-beta.27-28-macos-universal.dmg" length="99946785" type="application/octet-stream" sparkle:edSignature="y3r3JJG57ZAtfzRhkM2ctT3Gbw0iTLcRDD6nsxHpn5WitO4HAYop4aO9L0urNz3yG5NXVk/CQJOqM9j5YnfDAQ==" />
     </item>
   </channel>
 </rss>
